@@ -1,0 +1,28 @@
+% Modele : tableau - extension de plain avec tableau lu depuis un fichier CSV
+% Champs optionnels : title_tex, table_tex, table_num_tex, background_block, section_tex, slide_label, section_label
+\begin{frame}[t]
+
+\vspace{0.6cm}
+{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright 1.1\hspace{0.5em}Quantum track record\par}
+\vspace{0.4em}
+
+\small\begin{tabular}{p{0.2301\linewidth}p{0.1918\linewidth}p{0.5081\linewidth}}
+\toprule
+\textbf{Period} & \textbf{Context} & \textbf{Focus} \\
+\midrule
+\cellcolor{NouTableRow}2008 to 2016 & \cellcolor{NouTableRow}Academic research & \cellcolor{NouTableRow}\textbf{Quantum}: laser-matter TDSE, algorithms, phenomenology, high performance computing \\
+2021 to 2026 & Private research & \textbf{Quantum Intelligence}: quantum-like applied to thought, AI and quantum devices \\
+\cellcolor{NouTableRow}2025 to 2026 & \cellcolor{NouTableRow}Private research & \cellcolor{NouTableRow}\textbf{Quantum-like and Bourdieu field theory} applied to sociology and business \\
+Since February 2026 & Stealth startup & \textbf{Datacenter and quantum}, for a defense call for proposals \\
+\cellcolor{NouTableRow}Since April 2026 & \cellcolor{NouTableRow}Stealth startup & \cellcolor{NouTableRow}\textbf{PQC market penetration}: hybrid product and service offer \\
+\bottomrule
+\end{tabular}
+
+
+\begin{tikzpicture}[remember picture, overlay]
+  \node[anchor=south east, inner sep=0pt, xshift=-1.4cm, yshift=0.35cm]
+    at (current page.south east) {%
+      {\footnotesize\color{NoumanityBlack!50} 1.\hspace{0.5em}History}\hspace{0.8em}\includegraphics[height=0.8cm]{/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo-noumanity-color2.png}};
+\end{tikzpicture}
+
+\end{frame}
