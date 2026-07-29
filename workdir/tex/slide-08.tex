@@ -1,24 +1,14 @@
-% Modele : plain - titre + contenu libre (corps Markdown rendu en LaTeX)
-% Champs optionnels : title_tex, content, background_block, section_tex, slide_label, section_label
+% Modele : figure - titre + image/diagramme centre, ajuste a la page, legende optionnelle
+% Champs optionnels : title_tex, image_path, caption_tex, section_tex, background_block, slide_label, section_label
+% L'image est bornee en largeur ET en hauteur (keepaspectratio) pour garantir
+% qu'elle ne deborde jamais de la page, quelle que soit sa taille source.
 \begin{frame}[t]
 
 \vspace{0.6cm}
-{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright 2.5\hspace{0.5em}Le QPU, un accélérateur (comme le GPU)\par}
-\vspace{0.4em}
-Comme un GPU, un ordinateur quantique est un \textbf{accélérateur} branché sur un hôte classique (sous \textbf{Linux}), qui prépare le travail et récupère le résultat.
-
-\begin{itemize}\setlength{\itemsep}{2pt}
-  \item GPU (pilote DRM/KMS) ou QPU (pile de contrôle) : dans les deux cas, \textbf{Linux orchestre}
-\end{itemize}
-
+{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright Merci\par}
 \vspace{0.3em}
-\begin{center}\includegraphics[width=0.9\paperwidth,height=0.42\paperheight,keepaspectratio]{/home/jvtrudel/git/noumanity-formation/linux-and-quantum-computers/src/assets/gpu-qpu.pdf}\end{center}
-
-
-\begin{tikzpicture}[remember picture, overlay]
-  \node[anchor=south east, inner sep=0pt, xshift=-1.4cm, yshift=0.35cm]
-    at (current page.south east) {%
-      {\footnotesize\color{NoumanityBlack!50} 2.\hspace{0.5em}Ordinateur quantique}};
-\end{tikzpicture}
+\begin{center}
+\includegraphics[width=0.92\paperwidth,height=0.60\paperheight,keepaspectratio]{/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/assets/commanditaires-montage.png}\par\vspace{0.4em}{\small\color{NoumanityBlack!70}\itshape Merci à nos commanditaires et à la X-Minds Community}
+\end{center}
 
 \end{frame}

@@ -1,8 +1,9 @@
 ---
 diapo:
-  model: remerciements
+  model: plain
 content:
-  message: "North American Alliance for PQC market penetration"
-  focus: "Open discussion"
-  brand-logo: "@src/assets/logo-noumanity-color2.png"
+  title: "Ma rencontre avec Chrystian « Xavier » Guy"
+  background: "@src/assets/recit/rencontre-fond.png"
+params:
+  brand-logo: ""
 ---

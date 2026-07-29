@@ -2,15 +2,13 @@
 diapo:
   model: title
 content:
-  title: "noumanity Quantum Roadmap"
+  title: "De la Console à Mérida au studio DeepTech noumanity"
   authors:
     - name: "Jérémy Viau-Trudel"
-      role: "Strategy & Leadership for advanced cybersecurity technologies"
-    - name: "André Gerges"
-      role: "Advisor and Research Analyst in Cybersecurity and Compliance"
-  event: "Private communication to American Binary"
-  location: "Cris Salas and Glenn Kesselman"
-  date: "24 July 2026"
+  event: "Fiesta \"X-Minds\" Latina"
+  location: "À La Console"
+  date: "29 juillet 2026"
   logos:
     - "@src/assets/logo-noumanity-color2.png"
+  background: "@src/assets/recit/titre-malecon-fond.png"
 ---

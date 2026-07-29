@@ -1,15 +1,18 @@
 % Modele : title - page de titre
 % Champs optionnels : title_tex, authors_formatted, event_tex, date_tex, location_tex, logos_formatted, background_block
 \begin{frame}[plain]
-
+\begin{tikzpicture}[remember picture, overlay]
+  \node[at=(current page.center)] {%
+    \includegraphics[width=\paperwidth,height=\paperheight]{/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/assets/recit/titre-malecon-fond.png}};
+\end{tikzpicture}
 
 \vfill
-{\NouTitleFont\fontsize{21}{21}\selectfont\color{NoumanityBlack}\raggedright noumanity Quantum Roadmap\par}
+{\NouTitleFont\fontsize{21}{21}\selectfont\color{NoumanityBlack}\raggedright De la Console à Mérida au studio DeepTech noumanity\par}
 \vspace{2.0em}
 \begin{center}
   \begin{minipage}{0.85\linewidth}
     \raggedright
-    {\small\color{NoumanityBlack} \textbf{Jérémy Viau-Trudel} {\footnotesize\itshape Strategy \& Leadership for advanced cybersecurity technologies} \\[0.4em] \textbf{André Gerges} {\footnotesize\itshape Advisor and Research Analyst in Cybersecurity and Compliance}\par}
+    {\small\color{NoumanityBlack} Jérémy Viau-Trudel\par}
   \end{minipage}
 \end{center}
 \vfill
@@ -21,13 +24,13 @@
       \begin{minipage}{0.55\paperwidth}
         \raggedright
         {\footnotesize\color{NoumanityBlack!60}
-          Private communication to American Binary\par
+          Fiesta "X-Minds" Latina\par
           \vspace{0.2em}
-          Cris Salas and Glenn Kesselman\par
+          À La Console\par
           \vspace{0.2em}
-          24 July 2026}
+          29 juillet 2026}
       \end{minipage}};
   \node[anchor=south east, inner sep=0pt, xshift=-1.4cm, yshift=0.2cm]
-    at (current page.south east) {\raisebox{0pt}[1.1cm][0pt]{\includegraphics[height=1.1cm]{/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo-noumanity-color2.png}}};
+    at (current page.south east) {\raisebox{0pt}[1.1cm][0pt]{\includegraphics[height=1.1cm]{/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/assets/logo-noumanity-color2.png}}};
 \end{tikzpicture}
 \end{frame}

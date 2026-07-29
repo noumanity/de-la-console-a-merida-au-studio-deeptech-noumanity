@@ -1,7 +1,10 @@
-This is LuaHBTeX, Version 1.15.0 (TeX Live 2022/Debian)  (format=lualatex 2026.6.16)  24 JUL 2026 15:48
+This is LuaHBTeX, Version 1.15.0 (TeX Live 2022/Debian)  (format=lualatex 2026.6.16)  29 JUL 2026 15:12
  restricted system commands enabled.
-**/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/main.tex
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/main.tex
+**/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/
+workdir/main.tex
+
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/main.tex
 LaTeX2e <2022-11-01> patch level 1
 Lua module: luaotfload 2022-10-03 3.23 Lua based OpenType font support
 Lua module: lualibs 2022-10-04 2.75 ConTeXt Lua standard libraries.
@@ -1110,10 +1113,10 @@ Package fontspec Info: Font family 'NotoColorEmoji(0)' created for font 'Noto
 (fontspec)             - 'small caps'  (m/sc) with NFSS spec.: 
 
 
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/theme.gener
-ated.tex)
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/beamertheme
-Noumanity.sty
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/theme.generated.tex)
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/beamerthemeNoumanity.sty
 (/usr/share/texlive/texmf-dist/tex/latex/beamertheme-metropolis/beamerthememetr
 opolis.sty
 Package: beamerthememetropolis 2017/01/23 v1.2 Metropolis Beamer theme
@@ -1196,7 +1199,8 @@ Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'english'.
 
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/main.aux)
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/main.aux)
 \openout1 = main.aux
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 31.
@@ -1210,8 +1214,7 @@ LaTeX Font Info:    ... okay on input line 31.
 LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 31.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 3
 1.
-
-(/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
+ (/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
 File: ts1cmr.fd 2022/07/10 v2.5l Standard LaTeX font definitions
 )
 LaTeX Font Info:    ... okay on input line 31.
@@ -1284,8 +1287,10 @@ e
 ))
 Package hyperref Info: Link coloring OFF on input line 31.
 
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/main.out)
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/main.out)
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/main.out)
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/main.out)
 \@outlinefile=\write5
 
 \openout5 = main.out
@@ -1434,17 +1439,26 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
 
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/main.nav)
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/tex/slide-0
-1.tex
-LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <9> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 33.
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/main.nav)
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-01.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/recit/titre-malecon-fond.png, id=13, 1927.2pt x 1084.05pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/recit/titre-malecon-fond.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/recit/titre-malecon-fond.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/recit/titre-malecon-fond.png  used on input l
+ine 36.
+(luatex.def)             Requested size: 455.2446pt x 256.07509pt.
 
 (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-LatinModernRoman.cfg
 File: mt-LatinModernRoman.cfg 2021/02/21 v1.1 microtype config. file: Latin Mod
 ern Roman (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 33.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 36.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
@@ -1453,7 +1467,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 33.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 36.
 
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
@@ -1463,112 +1477,160 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
 LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <10.95> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 33.
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 36.
 LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <8> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 33.
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 36.
 LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <6> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 33.
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 36.
 
 (/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
 (RS)
 )
-</home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo-nou
-manity-color2.png, id=13, 512.1534pt x 142.3719pt>
-File: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/log
-o-noumanity-color2.png Graphic file (type png)
-<use /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo
--noumanity-color2.png>
-Package luatex.def Info: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roa
-dmap/src/assets/logo-noumanity-color2.png  used on input line 33.
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/logo-noumanity-color2.png, id=14, 512.1534pt x 142.3719pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/logo-noumanity-color2.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/logo-noumanity-color2.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/logo-noumanity-color2.png  used on input line
+ 36.
 (luatex.def)             Requested size: 112.58812pt x 31.2982pt.
  [1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}</home/jvtrudel/git/noumanity
--ops/noumanity-quantum-roadmap/src/assets/logo-noumanity-color2.png>])
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/tex/slide-0
-2.tex
-
-Package fontspec Warning: \addfontfeature(s) ignored on line 28; it cannot be
-(fontspec)                used with a font that wasn't selected by a fontspec
-(fontspec)                command.
-(fontspec)                 
-(fontspec)                 The current font is "\TU/lmss/m/n/10 ".
-(fontspec)                  The requested feature is "Numbers={Monospaced}". 
-
-LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <10> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 28.
-LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <7> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 28.
-LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <5> not available
-(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 28.
-
-Overfull \hbox (8.11943pt too wide) in paragraph at lines 28--28
-[][]  
- []
-
-File: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/log
-o-noumanity-color2.png Graphic file (type png)
-<use /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo
--noumanity-color2.png>
-Package luatex.def Info: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roa
-dmap/src/assets/logo-noumanity-color2.png  used on input line 28.
+-communication/event-xminds-console-juillet-2026/src/assets/recit/titre-malecon-
+fond.png></home/jvtrudel/git/noumanity-communication/event-xminds-console-juille
+t-2026/src/assets/logo-noumanity-color2.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-02.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/console-a-merida/merida-1-169.png, id=25, 1216.545pt x 684.5575pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/console-a-merida/merida-1-169.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/console-a-merida/merida-1-169.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/console-a-merida/merida-1-169.png  used on in
+put line 20.
+(luatex.def)             Requested size: 455.23798pt x 256.0817pt.
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/logo-noumanity-color2.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/logo-noumanity-color2.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/logo-noumanity-color2.png  used on input line
+ 20.
 (luatex.def)             Requested size: 81.87589pt x 22.76228pt.
-[2
+ [2
 
-])
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/tex/slide-0
-3.tex
-File: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/log
-o-noumanity-color2.png Graphic file (type png)
-<use /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo
--noumanity-color2.png>
-Package luatex.def Info: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roa
-dmap/src/assets/logo-noumanity-color2.png  used on input line 31.
-(luatex.def)             Requested size: 81.87589pt x 22.76228pt.
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/sr
+c/assets/console-a-merida/merida-1-169.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-03.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/console-a-merida/merida-2-169.png, id=32, 1358.07375pt x 763.85374pt>
+
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/console-a-merida/merida-2-169.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/console-a-merida/merida-2-169.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/console-a-merida/merida-2-169.png  used on in
+put line 14.
+(luatex.def)             Requested size: 455.2321pt x 256.07033pt.
  [3
 
-])
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/tex/slide-0
-4.tex
-File: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/log
-o-noumanity-color2.png Graphic file (type png)
-<use /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo
--noumanity-color2.png>
-Package luatex.def Info: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roa
-dmap/src/assets/logo-noumanity-color2.png  used on input line 25.
-(luatex.def)             Requested size: 81.87589pt x 22.76228pt.
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/sr
+c/assets/console-a-merida/merida-2-169.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-04.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/recit/merida-photos-fond.png, id=39, 1927.2pt x 1084.05pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/recit/merida-photos-fond.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/recit/merida-photos-fond.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/recit/merida-photos-fond.png  used on input l
+ine 14.
+(luatex.def)             Requested size: 455.2446pt x 256.07509pt.
+ [4
 
-Overfull \vbox (11.55444pt too high) detected at line 25
- []
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/sr
+c/assets/recit/merida-photos-fond.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-05.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/recit/fiasco-fond.png, id=45, 1927.2pt x 1084.05pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/recit/fiasco-fond.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/recit/fiasco-fond.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/recit/fiasco-fond.png  used on input line 14.
 
-[4
-
-])
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/tex/slide-0
-5.tex
-File: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/log
-o-noumanity-color2.png Graphic file (type png)
-<use /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo
--noumanity-color2.png>
-Package luatex.def Info: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roa
-dmap/src/assets/logo-noumanity-color2.png  used on input line 24.
-(luatex.def)             Requested size: 81.87589pt x 22.76228pt.
+(luatex.def)             Requested size: 455.2446pt x 256.07509pt.
  [5
 
-])
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/tex/slide-0
-6.tex
-File: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/log
-o-noumanity-color2.png Graphic file (type png)
-<use /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/src/assets/logo
--noumanity-color2.png>
-Package luatex.def Info: /home/jvtrudel/git/noumanity-ops/noumanity-quantum-roa
-dmap/src/assets/logo-noumanity-color2.png  used on input line 24.
-(luatex.def)             Requested size: 81.87589pt x 22.76228pt.
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/sr
+c/assets/recit/fiasco-fond.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-06.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/recit/rencontre-fond.png, id=51, 1927.2pt x 1084.05pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/recit/rencontre-fond.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/recit/rencontre-fond.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/recit/rencontre-fond.png  used on input line 
+14.
+(luatex.def)             Requested size: 455.2446pt x 256.07509pt.
  [6
 
-])
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/sr
+c/assets/recit/rencontre-fond.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-07.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/recit/deeptech-fond.png, id=57, 1927.2pt x 1084.05pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/recit/deeptech-fond.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/recit/deeptech-fond.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/recit/deeptech-fond.png  used on input line 1
+9.
+(luatex.def)             Requested size: 455.2446pt x 256.07509pt.
+ [7
+
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/sr
+c/assets/recit/deeptech-fond.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-08.tex
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/s
+rc/assets/commanditaires-montage.png, id=63, 2135.98pt x 576.1525pt>
+File: /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2
+026/src/assets/commanditaires-montage.png Graphic file (type png)
+<use /home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-20
+26/src/assets/commanditaires-montage.png>
+Package luatex.def Info: /home/jvtrudel/git/noumanity-communication/event-xmind
+s-console-juillet-2026/src/assets/commanditaires-montage.png  used on input lin
+e 14.
+(luatex.def)             Requested size: 418.8122pt x 112.96907pt.
+
+Overfull \hbox (20.4736pt too wide) in paragraph at lines 14--14
+ [] 
+ []
+
+LaTeX Font Info:    Font shape `TU/lmss/m/it' in size <10> not available
+(Font)              Font shape `TU/lmss/m/sl' tried instead on input line 14.
+[8
+
+</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/sr
+c/assets/commanditaires-montage.png>])
 \tf@nav=\write6
 
 \openout6 = main.nav
@@ -1579,32 +1641,31 @@ dmap/src/assets/logo-noumanity-color2.png  used on input line 24.
 
 \openout8 = main.snm
 
-(/home/jvtrudel/git/noumanity-ops/noumanity-quantum-roadmap/workdir/main.aux)
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/main.aux)
 Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: <no file>.
 )
 
 Here is how much of LuaTeX's memory you used:
- 35352 strings out of 478382
+ 35348 strings out of 478382
  125031,1977958 words of node,token memory allocated
- 2961 words of node memory still in use:
-   46 hlist, 6 vlist, 5 rule, 9 disc, 4 local_par, 72 glue, 11 kern, 13 penalty,
- 70 glyph, 207 attribute, 76 glue_spec, 105 attribute_list, 6 write, 2 save_pos,
- 34 pdf_literal, 8 pdf_colorstack, 1 pdf_setmatrix, 1 pdf_save, 1 pdf_restore no
-des
-   avail lists: 1:1,2:841,3:176,4:259,5:209,6:63,7:2384,8:10,9:617,10:15,11:150
- 53817 multiletter control sequences out of 65536+600000
- 83 fonts using 9906519 bytes
- 99i,13n,104p,1958b,751s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 2079 words of node memory still in use:
+   26 hlist, 6 vlist, 3 rule, 6 disc, 4 local_par, 56 glue, 6 kern, 15 penalty, 
+58 glyph, 97 attribute, 76 glue_spec, 50 attribute_list, 4 write, 10 pdf_colorst
+ack, 1 pdf_setmatrix, 1 pdf_save, 1 pdf_restore nodes
+   avail lists: 1:1,2:574,3:299,4:113,5:60,6:31,7:928,8:9,9:342,10:9,11:26
+ 53767 multiletter control sequences out of 65536+600000
+ 54 fonts using 7340695 bytes
+ 99i,13n,104p,1976b,739s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmsans10-oblique.otf></usr/share/texm
-f/fonts/opentype/public/lm/lmsans10-regular.otf></usr/share/texmf/fonts/opentype
-/public/lm/lmsans9-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmsans
-9-oblique.otf></usr/share/texmf/fonts/opentype/public/lm/lmsans10-bold.otf></usr
-/share/texmf/fonts/opentype/public/lm/lmsans17-regular.otf>
-Output written on main.pdf (6 pages, 51164 bytes).
+f/fonts/opentype/public/lm/lmsans9-regular.otf></usr/share/texmf/fonts/opentype/
+public/lm/lmsans10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmsans
+17-regular.otf>
+Output written on main.pdf (8 pages, 15760745 bytes).
 
-PDF statistics: 95 PDF objects out of 1000 (max. 8388607)
+PDF statistics: 102 PDF objects out of 1000 (max. 8388607)
  57 compressed objects within 1 object stream
- 13 named destinations out of 1000 (max. 131072)
+ 17 named destinations out of 1000 (max. 131072)
  16 words of extra memory for PDF output out of 10000 (max. 100000000)
 

@@ -1,15 +1,6 @@
 ---
 diapo:
-  model: tableau
+  model: plain
 content:
-  title: "Quantum track record"
-  section: "History"
-  csv: "@src/slide-02/timeline.csv"
-  columns:
-    - ratio: 0.24
-      wrap: true
-    - ratio: 0.20
-      wrap: true
-    - ratio: 0.53
-      wrap: true
+  background: "@src/assets/console-a-merida/merida-1-169.png"
 ---

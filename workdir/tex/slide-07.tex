@@ -1,20 +1,19 @@
 % Modele : plain - titre + contenu libre (corps Markdown rendu en LaTeX)
 % Champs optionnels : title_tex, content, background_block, section_tex, slide_label, section_label
 \begin{frame}[t]
-
-\vspace{0.6cm}
-{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright 2.4\hspace{0.5em}L'IBM Quantum System One de Bromont\par}
-\vspace{0.4em}
-
-
-\vspace{0.3em}
-\begin{center}\includegraphics[width=0.9\paperwidth,height=0.42\paperheight,keepaspectratio]{/home/jvtrudel/git/noumanity-formation/linux-and-quantum-computers/src/assets/bromont-controle.pdf}\par\vspace{0.25em}{\small\itshape\color{NoumanityBlack!70} Heron 156 qubits, opéré par PINQ². Le cœur est cryogénique ; on le pilote depuis Linux.}\end{center}
-
-
 \begin{tikzpicture}[remember picture, overlay]
-  \node[anchor=south east, inner sep=0pt, xshift=-1.4cm, yshift=0.35cm]
-    at (current page.south east) {%
-      {\footnotesize\color{NoumanityBlack!50} 2.\hspace{0.5em}Ordinateur quantique}};
+  \node[at=(current page.center)] {%
+    \includegraphics[width=\paperwidth,height=\paperheight]{/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/assets/recit/deeptech-fond.png}};
 \end{tikzpicture}
+\vspace{0.6cm}
+{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright Un an plus tard\par}
+\vspace{0.4em}
+Après un an de travail
+
+(et plusieurs autres échecs),
+
+je démarre un studio DeepTech.
+
+
 
 \end{frame}
