@@ -1,8 +1,15 @@
 ---
 diapo:
-  model: figure
+  model: plain
 content:
-  title: "Merci"
-  image: "@src/assets/commanditaires-montage.png"
-  caption: "Merci à nos commanditaires et à la X-Minds Community"
+  title: "Un an plus tard"
+  background: "@src/assets/recit/deeptech-fond.png"
+params:
+  brand-logo: ""
 ---
+
+Après un an de travail
+
+(et plusieurs autres échecs),
+
+je démarre un studio DeepTech.

@@ -2,7 +2,5 @@
 diapo:
   model: plain
 content:
-  background: "@src/assets/recit/merida-photos-fond.png"
-params:
-  brand-logo: ""
+  background: "@src/assets/console-a-merida/merida-1-169.png"
 ---

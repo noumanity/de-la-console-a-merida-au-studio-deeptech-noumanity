@@ -201,3 +201,36 @@ Casa del Pastel => @.dev/source-material/kiosque-1-portrait/casa-del-pastel2-2.w
 malecon => @.dev/source-material/kiosque-2-paysage/malecon-internacional.jpg
 
 oxxo => @.dev/source-material/kiosque-3-paysage/malecon-oxxo.webp
+
+## 6. ajustements présentation
+
+
+### commanditaires
+
+Ajouter le commanditaire CGuuy & co à la liste.
+logo => @.dev/source-material/commanditaires/cguy-and-co/logo-cguy-and-co.jpeg
+
+### page 3
+
+Sur l'image, changer "Compagnie xyz" par "Ey Canada!"
+
+
+### interchanger les pages 2 et 3
+
+### Ajouter une page après la page titre
+
+Titre => Avant j'avais une vie relax...
+
+Faire un montage photo avec les images dans 
+
+
+## 7. Titre et commanditaires sur les kiosques
+
+Sur les images kiosques, ajouter en haut le titre de l'évènement => Fiesta "X-Minds" Latina - Esprits singuliers, horizons sans frontières
+
+et dans le bas, en petit, les logos des commanditaires
+
+
+## 8. ajustement
+
+pivoter de 90 degré le kiosque 1

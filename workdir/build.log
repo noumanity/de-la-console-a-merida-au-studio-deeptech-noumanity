@@ -298,41 +298,44 @@ ome/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/
 assets/logo-noumanity-color2.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-02.tex [2</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/console-a-merida/merida-1-169.png>])
+nds-console-juillet-2026/src/assets/recit/vie-relax-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-03.tex [3</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/console-a-merida/merida-2-169.png>])
+nds-console-juillet-2026/src/assets/console-a-merida/merida-2-169-eycanada.png>
+])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-04.tex [4</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/recit/merida-photos-fond.png>])
+nds-console-juillet-2026/src/assets/console-a-merida/merida-1-169.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-05.tex [5</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/recit/fiasco-fond.png>])
+nds-console-juillet-2026/src/assets/recit/merida-photos-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-06.tex [6</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/recit/rencontre-fond.png>])
+nds-console-juillet-2026/src/assets/recit/fiasco-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-07.tex [7</home/jvtrudel/git/noumanity-communication/event-xmi
+nds-console-juillet-2026/src/assets/recit/rencontre-fond.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-08.tex [8</home/jvtrudel/git/noumanity-communication/event-xmi
 nds-console-juillet-2026/src/assets/recit/deeptech-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
-orkdir/tex/slide-08.tex
-Overfull \hbox (20.4736pt too wide) in paragraph at lines 14--14
- [] 
-[8</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026
+orkdir/tex/slide-09.tex
+Overfull \vbox (10.28769pt too high) detected at line 14
+[9</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026
 /src/assets/commanditaires-montage.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/main.aux))
 (see the transcript file for additional information)
- 2079 words of node memory still in use:
-   26 hlist, 6 vlist, 3 rule, 6 disc, 4 local_par, 56 glue, 6 kern, 15 penalty,
+ 2046 words of node memory still in use:
+   25 hlist, 6 vlist, 3 rule, 6 disc, 4 local_par, 53 glue, 6 kern, 14 penalty,
  58 glyph, 97 attribute, 76 glue_spec, 50 attribute_list, 4 write, 10 pdf_color
 stack, 1 pdf_setmatrix, 1 pdf_save, 1 pdf_restore nodes
-   avail lists: 1:1,2:574,3:299,4:113,5:60,6:31,7:928,8:9,9:342,10:9,11:26
+   avail lists: 1:1,2:454,3:300,4:113,5:60,6:31,7:931,8:9,9:343,10:9,11:26
 </usr/share/texmf/fonts/opentype/public/lm/lmsans10-oblique.otf></usr/share/tex
 mf/fonts/opentype/public/lm/lmsans9-regular.otf></usr/share/texmf/fonts/opentyp
 e/public/lm/lmsans10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lms
 ans17-regular.otf>
-Output written on main.pdf (8 pages, 15760745 bytes).
+Output written on main.pdf (9 pages, 19900455 bytes).
 Transcript written on main.log.
 This is LuaHBTeX, Version 1.15.0 (TeX Live 2022/Debian) 
  restricted system commands enabled.
@@ -634,39 +637,42 @@ ome/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/
 assets/logo-noumanity-color2.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-02.tex [2</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/console-a-merida/merida-1-169.png>])
+nds-console-juillet-2026/src/assets/recit/vie-relax-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-03.tex [3</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/console-a-merida/merida-2-169.png>])
+nds-console-juillet-2026/src/assets/console-a-merida/merida-2-169-eycanada.png>
+])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-04.tex [4</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/recit/merida-photos-fond.png>])
+nds-console-juillet-2026/src/assets/console-a-merida/merida-1-169.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-05.tex [5</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/recit/fiasco-fond.png>])
+nds-console-juillet-2026/src/assets/recit/merida-photos-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-06.tex [6</home/jvtrudel/git/noumanity-communication/event-xmi
-nds-console-juillet-2026/src/assets/recit/rencontre-fond.png>])
+nds-console-juillet-2026/src/assets/recit/fiasco-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/tex/slide-07.tex [7</home/jvtrudel/git/noumanity-communication/event-xmi
+nds-console-juillet-2026/src/assets/recit/rencontre-fond.png>])
+(/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
+orkdir/tex/slide-08.tex [8</home/jvtrudel/git/noumanity-communication/event-xmi
 nds-console-juillet-2026/src/assets/recit/deeptech-fond.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
-orkdir/tex/slide-08.tex
-Overfull \hbox (20.4736pt too wide) in paragraph at lines 14--14
- [] 
-[8</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026
+orkdir/tex/slide-09.tex
+Overfull \vbox (10.28769pt too high) detected at line 14
+[9</home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026
 /src/assets/commanditaires-montage.png>])
 (/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/w
 orkdir/main.aux))
 (see the transcript file for additional information)
- 2079 words of node memory still in use:
-   26 hlist, 6 vlist, 3 rule, 6 disc, 4 local_par, 56 glue, 6 kern, 15 penalty,
+ 2046 words of node memory still in use:
+   25 hlist, 6 vlist, 3 rule, 6 disc, 4 local_par, 53 glue, 6 kern, 14 penalty,
  58 glyph, 97 attribute, 76 glue_spec, 50 attribute_list, 4 write, 10 pdf_color
 stack, 1 pdf_setmatrix, 1 pdf_save, 1 pdf_restore nodes
-   avail lists: 1:1,2:574,3:299,4:113,5:60,6:31,7:928,8:9,9:342,10:9,11:26
+   avail lists: 1:1,2:454,3:300,4:113,5:60,6:31,7:931,8:9,9:343,10:9,11:26
 </usr/share/texmf/fonts/opentype/public/lm/lmsans10-oblique.otf></usr/share/tex
 mf/fonts/opentype/public/lm/lmsans9-regular.otf></usr/share/texmf/fonts/opentyp
 e/public/lm/lmsans10-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lms
 ans17-regular.otf>
-Output written on main.pdf (8 pages, 15760745 bytes).
+Output written on main.pdf (9 pages, 19900455 bytes).
 Transcript written on main.log.

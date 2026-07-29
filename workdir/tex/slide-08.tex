@@ -1,14 +1,19 @@
-% Modele : figure - titre + image/diagramme centre, ajuste a la page, legende optionnelle
-% Champs optionnels : title_tex, image_path, caption_tex, section_tex, background_block, slide_label, section_label
-% L'image est bornee en largeur ET en hauteur (keepaspectratio) pour garantir
-% qu'elle ne deborde jamais de la page, quelle que soit sa taille source.
+% Modele : plain - titre + contenu libre (corps Markdown rendu en LaTeX)
+% Champs optionnels : title_tex, content, background_block, section_tex, slide_label, section_label
 \begin{frame}[t]
-
+\begin{tikzpicture}[remember picture, overlay]
+  \node[at=(current page.center)] {%
+    \includegraphics[width=\paperwidth,height=\paperheight]{/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/assets/recit/deeptech-fond.png}};
+\end{tikzpicture}
 \vspace{0.6cm}
-{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright Merci\par}
-\vspace{0.3em}
-\begin{center}
-\includegraphics[width=0.92\paperwidth,height=0.60\paperheight,keepaspectratio]{/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/assets/commanditaires-montage.png}\par\vspace{0.4em}{\small\color{NoumanityBlack!70}\itshape Merci à nos commanditaires et à la X-Minds Community}
-\end{center}
+{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright Un an plus tard\par}
+\vspace{0.4em}
+Après un an de travail
+
+(et plusieurs autres échecs),
+
+je démarre un studio DeepTech.
+
+
 
 \end{frame}

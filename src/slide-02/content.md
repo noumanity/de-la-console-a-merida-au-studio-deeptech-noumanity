@@ -2,5 +2,8 @@
 diapo:
   model: plain
 content:
-  background: "@src/assets/console-a-merida/merida-1-169.png"
+  title: "Avant j'avais une vie relax..."
+  background: "@src/assets/recit/vie-relax-fond.png"
+params:
+  brand-logo: ""
 ---

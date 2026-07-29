@@ -1,25 +1,14 @@
-% Modele : plain - titre + contenu libre (corps Markdown rendu en LaTeX)
-% Champs optionnels : title_tex, content, background_block, section_tex, slide_label, section_label
+% Modele : figure - titre + image/diagramme centre, ajuste a la page, legende optionnelle
+% Champs optionnels : title_tex, image_path, caption_tex, section_tex, background_block, slide_label, section_label
+% L'image est bornee en largeur ET en hauteur (keepaspectratio) pour garantir
+% qu'elle ne deborde jamais de la page, quelle que soit sa taille source.
 \begin{frame}[t]
 
 \vspace{0.6cm}
-{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright 3.1\hspace{0.5em}L'ambition de noumanity\par}
-\vspace{0.4em}
-Une plateforme \textbf{souveraine et ouverte} de calcul quantique.
-
-\begin{itemize}\setlength{\itemsep}{2pt}
-  \item \textbf{Souveraine} : accélérer l'accès des entreprises québécoises au calcul quantique
-  \item \textbf{Ouverte} : participative, résultats 100\% libres et open source
-\end{itemize}
-
+{\fontsize{19}{19}\selectfont\color{NoumanityBlack}\raggedright Merci\par}
 \vspace{0.3em}
-\begin{center}\includegraphics[width=0.9\paperwidth,height=0.42\paperheight,keepaspectratio]{/home/jvtrudel/git/noumanity-formation/linux-and-quantum-computers/src/assets/plateforme-souveraine.pdf}\par\vspace{0.25em}{\small\itshape\color{NoumanityBlack!70} Trois composants : datacenter NationTech, librairie d'algorithmes quantiques, connexion sécure (VPN American Binary).}\end{center}
-
-
-\begin{tikzpicture}[remember picture, overlay]
-  \node[anchor=south east, inner sep=0pt, xshift=-1.4cm, yshift=0.35cm]
-    at (current page.south east) {%
-      {\footnotesize\color{NoumanityBlack!50} 3.\hspace{0.5em}noumanity}};
-\end{tikzpicture}
+\begin{center}
+\includegraphics[width=0.92\paperwidth,height=0.60\paperheight,keepaspectratio]{/home/jvtrudel/git/noumanity-communication/event-xminds-console-juillet-2026/src/assets/commanditaires-montage.png}\par\vspace{0.4em}{\small\color{NoumanityBlack!70}\itshape Merci à nos commanditaires et à la X-Minds Community}
+\end{center}
 
 \end{frame}

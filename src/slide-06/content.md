@@ -2,8 +2,8 @@
 diapo:
   model: plain
 content:
-  title: "Ma rencontre avec Chrystian « Xavier » Guy"
-  background: "@src/assets/recit/rencontre-fond.png"
+  title: "Fiascos à répétition"
+  background: "@src/assets/recit/fiasco-fond.png"
 params:
   brand-logo: ""
 ---
